@@ -1,0 +1,10 @@
+# Python Dependencies
+
+# Typing
+typing; python_version < '3.5'
+
+# Essential Packages
+numpy
+pandas
+requests
+flask
